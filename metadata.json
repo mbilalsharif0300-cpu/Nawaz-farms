@@ -1,0 +1,6 @@
+{
+  "name": "Nawaz Farms",
+  "description": "Nawaz Farms - Premium fresh produce and grocery store with instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
